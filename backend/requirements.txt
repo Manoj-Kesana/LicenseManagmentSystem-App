@@ -1,0 +1,8 @@
+fastapi>=0.109,<0.115
+uvicorn[standard]>=0.27
+sqlalchemy>=2.0
+python-jose[cryptography]>=3.3
+bcrypt>=4.0
+python-multipart>=0.0.6
+pydantic[email]>=2.5
+pydantic-settings>=2.1

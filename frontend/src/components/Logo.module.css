@@ -1,0 +1,57 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon svg {
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover .icon svg {
+  transform: scale(1.05);
+}
+
+.text {
+  font-weight: 700;
+  font-size: inherit;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, var(--logo-text-start) 0%, var(--logo-text-end) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.small .icon {
+  width: 28px;
+  height: 28px;
+}
+
+.medium .icon {
+  width: 36px;
+  height: 36px;
+}
+
+.large .icon {
+  width: 48px;
+  height: 48px;
+}
+
+.compact {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.compact .text {
+  font-size: 1rem;
+}
